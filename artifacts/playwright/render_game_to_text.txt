@@ -1,0 +1,1 @@
+{"mode":"playing","coordinateSystem":"card-row index starts at 0 from left to right","turn":"Player","topCard":"RED+2","pendingDraw":0,"playerHand":["B2","G4"],"cpuHandCount":5,"drawPileCount":2,"score":{"player":0,"cpu":0},"winner":null,"timeMs":916.666666666666,"message":"CPU drew 4 cards."}

@@ -1,0 +1,16 @@
+[
+  {
+    "buttons": [
+      "left_mouse_button"
+    ],
+    "mouse_x": 0.06,
+    "mouse_y": 0.82,
+    "frames": 3
+  },
+  {
+    "buttons": [],
+    "mouse_x": 0.5,
+    "mouse_y": 0.5,
+    "frames": 36
+  }
+]
